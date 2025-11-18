@@ -10,5 +10,13 @@ class Player extends Phaser.GameObjects.Rectangle {
 
     scene.add.existing(this);
   }
+
+  moveRight() {
+    this.x += 10;
+  }
+
+  moveLeft() {
+    this.x -= 10;
+  }
 }
 export default Player;
