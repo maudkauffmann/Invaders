@@ -9,6 +9,10 @@ class Player extends Phaser.GameObjects.Rectangle {
     super(scene, x, y, width, height, color);
 
     scene.add.existing(this);
+
+    scene.physics.add.existing(this);
+
+    this.body.setCollideWorldBounds(true);
   }
 
   moveRight() {
