@@ -4,7 +4,14 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b38bf6f2-741b-4c4c-bbad-42f0bab32f50" name="Changes" comment="création classe gestion lasers, gestion lasers au clavier et suppresion du laser" />
+    <list default="true" id="b38bf6f2-741b-4c4c-bbad-42f0bab32f50" name="Changes" comment="création classe gestion lasers, gestion lasers au clavier et suppresion du laser">
+      <change beforePath="$PROJECT_DIR$/.idea/codeStyles/Project.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/codeStyles/Project.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/object/EnemiesGroup.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/object/EnemiesGroup.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/object/Enemy.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/object/Enemy.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/scene/Play.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/scene/Play.js" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -20,9 +27,9 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 7
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7
+}</component>
   <component name="ProjectId" id="35yIfUpVEgPiWf8YfYhyALj4C3Y" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -35,13 +42,13 @@
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "main",
-    "last_opened_file_path": "/working/kauf0014/r301-js-introduction",
+    "last_opened_file_path": "C:/Users/Maudk/OneDrive/Documents/BUT-info/r301-js-invaders",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "JavaScript.Libraries",
+    "settings.editor.selected.configurable": "preferences.sourceCode",
     "ts.external.directory.path": "/opt/webstorm/plugins/javascript-plugin/jsLanguageServicesImpl/external",
     "vue.rearranger.settings.migration": "true"
   }
@@ -49,7 +56,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-e03c56caf84a-JavaScript-WS-252.23892.411" />
+        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-WS-252.27397.92" />
       </set>
     </attachedChunks>
   </component>
@@ -61,6 +68,8 @@
       <option name="presentableId" value="Default" />
       <updated>1764075987812</updated>
       <workItem from="1764075988883" duration="9874000" />
+      <workItem from="1764683958531" duration="195000" />
+      <workItem from="1764684166002" duration="3116000" />
     </task>
     <task id="LOCAL-00001" summary="création classe gestion lasers, gestion lasers au clavier et suppresion du laser">
       <option name="closed" value="true" />

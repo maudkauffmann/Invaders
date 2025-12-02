@@ -1,11 +1,13 @@
 import Phaser from "phaser";
 import Player from "../object/Player.js";
 import LaserGroup from "../object/LaserGroup.js";
+import EnemiesGroup from "../object/EnemiesGroup.js";
 
 class Play extends Phaser.Scene {
   player = null;
   keys = null;
   lasers = null;
+  enemiesGroup = null;
 
   create() {
     this.player = new Player(this);
@@ -23,6 +25,9 @@ class Play extends Phaser.Scene {
       const laserY = this.player.y - this.player.height / 2;
       this.lasers.fire(this.player.x, laserY);
     });
+
+    this.enemiesGroup = new EnemiesGroup(this, 60, 20); // 60 ennemis max, rayon 20
+    this.enemiesGroup.start();
   }
 
   update() {
