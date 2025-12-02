@@ -26,8 +26,21 @@ class Play extends Phaser.Scene {
       this.lasers.fire(this.player.x, laserY);
     });
 
-    this.enemiesGroup = new EnemiesGroup(this, 60, 20); // 60 ennemis max, rayon 20
+    this.enemiesGroup = new EnemiesGroup(this, 60, 20);
     this.enemiesGroup.start();
+
+    this.physics.add.overlap(
+      this.lasers,
+      this.enemiesGroup.getChildren(),
+      (laser, enemy) => {
+        laser.setActive(false);
+        laser.setVisible(false);
+        enemy.setActive(false);
+        enemy.setVisible(false);
+      },
+      null,
+      this,
+    );
   }
 
   update() {
