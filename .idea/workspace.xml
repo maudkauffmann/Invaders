@@ -4,12 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b38bf6f2-741b-4c4c-bbad-42f0bab32f50" name="Changes" comment="Fin Gestion du déplacement et&#10;Suppression des ennemis">
+    <list default="true" id="b38bf6f2-741b-4c4c-bbad-42f0bab32f50" name="Changes" comment="Correction de tous les codes pour assurer la collision sans eviter aucun ennemis">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/object/EnemiesGroup.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/object/EnemiesGroup.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/object/Enemy.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/object/Enemy.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/object/Laser.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/object/Laser.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/object/LaserGroup.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/object/LaserGroup.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/scene/Play.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/scene/Play.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -72,7 +68,7 @@
       <workItem from="1764684166002" duration="5919000" />
       <workItem from="1766237705654" duration="334000" />
       <workItem from="1766589808000" duration="314000" />
-      <workItem from="1767183069759" duration="5023000" />
+      <workItem from="1767183069759" duration="5682000" />
     </task>
     <task id="LOCAL-00001" summary="création classe gestion lasers, gestion lasers au clavier et suppresion du laser">
       <option name="closed" value="true" />
@@ -98,7 +94,15 @@
       <option name="project" value="LOCAL" />
       <updated>1764689958835</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Correction de tous les codes pour assurer la collision sans eviter aucun ennemis">
+      <option name="closed" value="true" />
+      <created>1767188457217</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1767188457217</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -108,6 +112,7 @@
     <MESSAGE value="création classe gestion lasers, gestion lasers au clavier et suppresion du laser" />
     <MESSAGE value="Création des ennemis et de leur apparition" />
     <MESSAGE value="Fin Gestion du déplacement et&#10;Suppression des ennemis" />
-    <option name="LAST_COMMIT_MESSAGE" value="Fin Gestion du déplacement et&#10;Suppression des ennemis" />
+    <MESSAGE value="Correction de tous les codes pour assurer la collision sans eviter aucun ennemis" />
+    <option name="LAST_COMMIT_MESSAGE" value="Correction de tous les codes pour assurer la collision sans eviter aucun ennemis" />
   </component>
 </project>

@@ -7,12 +7,22 @@ class Play extends Phaser.Scene {
   player = null;
   keys = null;
   lasers = null;
-  enemiesGroup = null;
+  enemies = null;
 
   create() {
     this.player = new Player(this);
     this.lasers = new LaserGroup(this, 5);
     this.enemies = new EnemiesGroup(this, 60, 20);
+    this.score = 0;
+    this.scoreText = this.add.text(10, 10, "Score : 0", {
+      fontSize: "20px",
+      fill: "#ffffff",
+    });
+    this.lives = 10;
+    this.livesText = this.add.text(10, 40, "Vies : 3", {
+      fontSize: "20px",
+      fill: "#ffffff",
+    });
 
     this.keys = this.input.keyboard.addKeys({
       left: Phaser.Input.Keyboard.KeyCodes.LEFT,
@@ -36,6 +46,8 @@ class Play extends Phaser.Scene {
       this.enemies.remove(enemy, true);
       enemy.setActive(false);
       enemy.setVisible(false);
+      this.score++;
+      this.scoreText.setText(`Score : ${this.score}`);
     });
   }
 
