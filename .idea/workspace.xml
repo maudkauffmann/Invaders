@@ -5,6 +5,11 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="b38bf6f2-741b-4c4c-bbad-42f0bab32f50" name="Changes" comment="Fin Gestion du déplacement et&#10;Suppression des ennemis">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/object/EnemiesGroup.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/object/EnemiesGroup.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/object/Enemy.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/object/Enemy.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/object/Laser.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/object/Laser.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/object/LaserGroup.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/object/LaserGroup.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/scene/Play.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/scene/Play.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -44,7 +49,7 @@
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "settings.editor.selected.configurable": "preferences.sourceCode",
-    "ts.external.directory.path": "/opt/webstorm/plugins/javascript-plugin/jsLanguageServicesImpl/external",
+    "ts.external.directory.path": "C:\\Program Files\\JetBrains\\WebStorm 2025.2.4\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
@@ -65,6 +70,9 @@
       <workItem from="1764075988883" duration="9874000" />
       <workItem from="1764683958531" duration="195000" />
       <workItem from="1764684166002" duration="5919000" />
+      <workItem from="1766237705654" duration="334000" />
+      <workItem from="1766589808000" duration="314000" />
+      <workItem from="1767183069759" duration="5023000" />
     </task>
     <task id="LOCAL-00001" summary="création classe gestion lasers, gestion lasers au clavier et suppresion du laser">
       <option name="closed" value="true" />

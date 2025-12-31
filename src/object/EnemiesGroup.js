@@ -1,6 +1,10 @@
 import Phaser from "phaser";
 import Enemy from "./Enemy.js";
 
+function rand(min, max) {
+  return Math.floor(Math.random() * (max - min + 1)) + min;
+}
+
 class EnemiesGroup extends Phaser.GameObjects.Group {
   constructor(scene, maxSize = 60, radius = 20) {
     super(scene, {
@@ -11,58 +15,52 @@ class EnemiesGroup extends Phaser.GameObjects.Group {
 
     this.scene = scene;
     this.radius = radius;
-
-    for (let i = 0; i < maxSize; i++) {
-      const enemy = new Enemy(scene, 0, 0, radius);
-      enemy.active = false;
-      enemy.visible = false;
-      this.add(enemy);
-    }
   }
 
   start() {
     this.scene.time.addEvent({
       delay: 2000,
       loop: true,
-      callback: () => {
-        const count = Math.floor(2 + Math.random() * 4);
+      callback: () => this.spawnWave(),
+    });
+  }
+  spawnWave() {
+    const count = rand(2, 6);
 
-        for (let i = 0; i < count; i++) {
-          const enemy = this.getFirstDead(true);
-          if (enemy) {
-            const x =
-              this.radius +
-              Math.random() * (this.scene.game.canvas.width - this.radius * 2);
-            enemy.setPosition(x, 50);
-            enemy.active = true;
-            enemy.visible = true;
+    for (let i = 0; i < count; i++) {
+      const enemy = this.getFirstDead(true);
+      if (!enemy) continue;
 
-            const color = new Phaser.Display.Color();
-            color.random();
-            enemy.fillColor = color.color;
+      const canvas = this.scene.game.canvas;
+      const x = rand(0, canvas.width);
+      const color = rand(0, 0xffffff);
+
+      enemy.setRadius(this.radius);
+      enemy.setFillStyle(color);
+      enemy.setStrokeStyle(2, color);
+
+      enemy.setPosition(x, 50);
+      enemy.setActive(true);
+      enemy.setVisible(true);
+    }
+    const enemiesSnapshot = [...this.getChildren()];
+    this.scene.tweens.add({
+      targets: enemiesSnapshot,
+      y: `+=${this.radius * 3}`,
+      duration: 1000,
+      ease: "Quadratic.InOut",
+      onComplete: () => {
+        const canvasHeight = this.scene.game.canvas.height;
+
+        enemiesSnapshot.forEach((enemy) => {
+          if (enemy.active && enemy.y > canvasHeight) {
+            this.remove(enemy, true);
+            enemy.setActive(false);
+            enemy.setVisible(false);
           }
-        }
-
-        const enemies = [...this.getChildren()];
-
-        this.scene.tweens.add({
-          targets: enemies,
-          y: `+=${this.radius * 3}`,
-          duration: 1000,
-          ease: "Quadratic.InOut",
-          onComplete: () => {
-            // Désactiver les ennemis hors écran
-            enemies.forEach((e) => {
-              if (e.y > this.scene.game.canvas.height) {
-                e.active = false;
-                e.visible = false;
-              }
-            });
-          },
         });
       },
     });
   }
 }
-
 export default EnemiesGroup;

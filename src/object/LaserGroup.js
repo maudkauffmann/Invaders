@@ -1,29 +1,39 @@
+// src/object/LaserGroup.js
 import Phaser from "phaser";
 import Laser from "./Laser.js";
 
 class LaserGroup extends Phaser.GameObjects.Group {
-  constructor(scene, maxSize = 5) {
+  constructor(scene, size = 5) {
     super(scene, {
       classType: Laser,
-      maxSize,
-      runChildUpdate: true,
+      maxSize: size,
+      runChildUpdate: false
     });
 
     this.scene = scene;
-
-    for (let i = 0; i < maxSize; i++) {
-      const laser = new Laser(scene, this);
-      laser.setActive(false);
-      laser.setVisible(false);
-      this.add(laser);
-    }
   }
 
   fire(x, y) {
     const laser = this.getFirstDead(true);
-    if (laser) {
-      laser.shoot(x, y);
+    if (!laser) {
+      return;
     }
+
+    laser.setPosition(x, y);
+    laser.setActive(true);
+    laser.setVisible(true);
+
+    this.scene.tweens.add({
+      targets: laser,
+      y: 0,
+      duration: 1000,
+      ease: "Linear",
+      onComplete: () => {
+        this.remove(laser, true);
+        laser.setActive(false);
+        laser.setVisible(false);
+      }
+    });
   }
 }
 

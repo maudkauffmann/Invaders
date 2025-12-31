@@ -12,6 +12,7 @@ class Play extends Phaser.Scene {
   create() {
     this.player = new Player(this);
     this.lasers = new LaserGroup(this, 5);
+    this.enemies = new EnemiesGroup(this, 60, 20);
 
     this.keys = this.input.keyboard.addKeys({
       left: Phaser.Input.Keyboard.KeyCodes.LEFT,
@@ -21,26 +22,21 @@ class Play extends Phaser.Scene {
 
     this.input.keyboard.on("keydown-SPACE", () => {
       this.cameras.main.flash(100, 255, 255, 255);
-
-      const laserY = this.player.y - this.player.height / 2;
-      this.lasers.fire(this.player.x, laserY);
+      const x = this.player.x;
+      const y = this.player.y - this.player.height / 2;
+      this.lasers.fire(x, y);
     });
 
-    this.enemiesGroup = new EnemiesGroup(this, 60, 20);
-    this.enemiesGroup.start();
+    this.enemies.start();
 
-    this.physics.add.overlap(
-      this.lasers,
-      this.enemiesGroup.getChildren(),
-      (laser, enemy) => {
-        laser.setActive(false);
-        laser.setVisible(false);
-        enemy.setActive(false);
-        enemy.setVisible(false);
-      },
-      null,
-      this,
-    );
+    this.physics.add.overlap(this.lasers, this.enemies, (laser, enemy) => {
+      this.lasers.remove(laser, true);
+      laser.setActive(false);
+      laser.setVisible(false);
+      this.enemies.remove(enemy, true);
+      enemy.setActive(false);
+      enemy.setVisible(false);
+    });
   }
 
   update() {
