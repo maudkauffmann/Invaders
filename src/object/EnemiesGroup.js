@@ -42,6 +42,17 @@ class EnemiesGroup extends Phaser.GameObjects.Group {
       enemy.setPosition(x, 50);
       enemy.setActive(true);
       enemy.setVisible(true);
+
+      const left = x - rand(30, 80);
+      const right = x + rand(30, 80);
+      this.scene.tweens.add({
+        targets: enemy,
+        x: { from: left, to: right },
+        duration: 2000,
+        ease: "Quadratic.InOut",
+        yoyo: true,
+        repeat: -1,
+      });
     }
     const enemiesSnapshot = [...this.getChildren()];
     this.scene.tweens.add({
