@@ -25,18 +25,18 @@ class BonusGroup extends Phaser.GameObjects.Group {
         bonus.setActive(true);
         bonus.setVisible(true);
 
-        // chute linéaire en 1 seconde
         this.scene.tweens.add({
           targets: bonus,
           y: canvas.height + 20,
           duration: 1000,
           ease: "Linear",
-          onComplete() {
+          onComplete: () => {
             bonus.setActive(false);
             bonus.setVisible(false);
+            this.remove(bonus, true);
+            this.#setTimeout();
           },
         });
-        this.#setTimeout();
       },
     });
   }

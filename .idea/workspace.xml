@@ -4,7 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b38bf6f2-741b-4c4c-bbad-42f0bab32f50" name="Changes" comment="émission de l’événement enemy:bottomReached, décrémenter les vies, bornage à 0 et arrêt du jeu avec message de fin" />
+    <list default="true" id="b38bf6f2-741b-4c4c-bbad-42f0bab32f50" name="Changes" comment="ajout des bonus (classe), groupe de bonus (classe), méthode #setTimeout et émission aléatoire avec chute linéaire">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/object/BonusGroup.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/object/BonusGroup.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/scene/Play.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/scene/Play.js" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -65,7 +69,7 @@
       <workItem from="1764684166002" duration="5919000" />
       <workItem from="1766237705654" duration="334000" />
       <workItem from="1766589808000" duration="314000" />
-      <workItem from="1767183069759" duration="6686000" />
+      <workItem from="1767183069759" duration="7324000" />
     </task>
     <task id="LOCAL-00001" summary="création classe gestion lasers, gestion lasers au clavier et suppresion du laser">
       <option name="closed" value="true" />
@@ -115,7 +119,15 @@
       <option name="project" value="LOCAL" />
       <updated>1767189740168</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="ajout des bonus (classe), groupe de bonus (classe), méthode #setTimeout et émission aléatoire avec chute linéaire">
+      <option name="closed" value="true" />
+      <created>1767190054466</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1767190054466</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -128,6 +140,7 @@
     <MESSAGE value="Correction de tous les codes pour assurer la collision sans eviter aucun ennemis" />
     <MESSAGE value="ajout du score et des vies (affichage texte), incrément du score et décrément d’une vie" />
     <MESSAGE value="émission de l’événement enemy:bottomReached, décrémenter les vies, bornage à 0 et arrêt du jeu avec message de fin" />
-    <option name="LAST_COMMIT_MESSAGE" value="émission de l’événement enemy:bottomReached, décrémenter les vies, bornage à 0 et arrêt du jeu avec message de fin" />
+    <MESSAGE value="ajout des bonus (classe), groupe de bonus (classe), méthode #setTimeout et émission aléatoire avec chute linéaire" />
+    <option name="LAST_COMMIT_MESSAGE" value="ajout des bonus (classe), groupe de bonus (classe), méthode #setTimeout et émission aléatoire avec chute linéaire" />
   </component>
 </project>

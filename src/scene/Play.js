@@ -2,22 +2,26 @@ import Phaser from "phaser";
 import Player from "../object/Player.js";
 import LaserGroup from "../object/LaserGroup.js";
 import EnemiesGroup from "../object/EnemiesGroup.js";
+import BonusGroup from "../object/BonusGroup.js";
 
 class Play extends Phaser.Scene {
   player = null;
   keys = null;
   lasers = null;
   enemies = null;
+  bonusGroup = null;
 
   create() {
     this.player = new Player(this);
     this.lasers = new LaserGroup(this, 5);
     this.enemies = new EnemiesGroup(this, 60, 20);
+    //score
     this.score = 0;
     this.scoreText = this.add.text(10, 10, "Score : 0", {
       fontSize: "20px",
       fill: "#ffffff",
     });
+    //vies
     this.lives = 10;
     this.livesText = this.add.text(10, 40, "Vies : 10", {
       fontSize: "20px",
@@ -36,6 +40,17 @@ class Play extends Phaser.Scene {
         });
         this.scene.pause();
       }
+    });
+
+    //bonus
+    this.bonusGroup = new BonusGroup(this);
+    this.bonusGroup.start();
+    this.physics.add.overlap(this.player, this.bonusGroup, (_, bonus) => {
+      bonus.setActive(false);
+      bonus.setVisible(false);
+      this.bonusGroup.remove(bonus, true);
+      this.score += 50;
+      this.scoreText.setText(`Score : ${this.score}`);
     });
 
     this.keys = this.input.keyboard.addKeys({
