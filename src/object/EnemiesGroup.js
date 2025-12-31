@@ -54,9 +54,10 @@ class EnemiesGroup extends Phaser.GameObjects.Group {
 
         enemiesSnapshot.forEach((enemy) => {
           if (enemy.active && enemy.y > canvasHeight) {
-            this.remove(enemy, true);
             enemy.setActive(false);
             enemy.setVisible(false);
+            this.remove(enemy, true);
+            this.scene.events.emit("enemy:bottomReached");
           }
         });
       },

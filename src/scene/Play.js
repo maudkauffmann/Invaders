@@ -19,9 +19,23 @@ class Play extends Phaser.Scene {
       fill: "#ffffff",
     });
     this.lives = 10;
-    this.livesText = this.add.text(10, 40, "Vies : 3", {
+    this.livesText = this.add.text(10, 40, "Vies : 10", {
       fontSize: "20px",
       fill: "#ffffff",
+    });
+
+    this.events.on("enemy:bottomReached", () => {
+      this.lives--;
+      this.livesText.setText(`Vies : ${this.lives}`);
+      if (this.lives <= 0) {
+        this.lives = 0;
+        this.livesText.setText("Vies : 0");
+        this.add.text(200, 200, "Fin du jeu", {
+          fontSize: "40px",
+          fill: "#ff0000",
+        });
+        this.scene.pause();
+      }
     });
 
     this.keys = this.input.keyboard.addKeys({

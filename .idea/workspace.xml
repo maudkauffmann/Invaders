@@ -4,8 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="b38bf6f2-741b-4c4c-bbad-42f0bab32f50" name="Changes" comment="Correction de tous les codes pour assurer la collision sans eviter aucun ennemis">
+    <list default="true" id="b38bf6f2-741b-4c4c-bbad-42f0bab32f50" name="Changes" comment="ajout du score et des vies (affichage texte), incrément du score et décrément d’une vie">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/object/EnemiesGroup.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/object/EnemiesGroup.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/scene/Play.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/scene/Play.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -68,7 +69,7 @@
       <workItem from="1764684166002" duration="5919000" />
       <workItem from="1766237705654" duration="334000" />
       <workItem from="1766589808000" duration="314000" />
-      <workItem from="1767183069759" duration="5682000" />
+      <workItem from="1767183069759" duration="6361000" />
     </task>
     <task id="LOCAL-00001" summary="création classe gestion lasers, gestion lasers au clavier et suppresion du laser">
       <option name="closed" value="true" />
@@ -102,7 +103,15 @@
       <option name="project" value="LOCAL" />
       <updated>1767188457217</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="ajout du score et des vies (affichage texte), incrément du score et décrément d’une vie">
+      <option name="closed" value="true" />
+      <created>1767188926237</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1767188926237</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -113,6 +122,7 @@
     <MESSAGE value="Création des ennemis et de leur apparition" />
     <MESSAGE value="Fin Gestion du déplacement et&#10;Suppression des ennemis" />
     <MESSAGE value="Correction de tous les codes pour assurer la collision sans eviter aucun ennemis" />
-    <option name="LAST_COMMIT_MESSAGE" value="Correction de tous les codes pour assurer la collision sans eviter aucun ennemis" />
+    <MESSAGE value="ajout du score et des vies (affichage texte), incrément du score et décrément d’une vie" />
+    <option name="LAST_COMMIT_MESSAGE" value="ajout du score et des vies (affichage texte), incrément du score et décrément d’une vie" />
   </component>
 </project>
